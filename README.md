@@ -64,7 +64,7 @@ An experimental automated growing system that connects software with a physical 
 
 **Embedded & robotics**
 
-<p><img src="https://skillicons.dev/icons?i=arduino,raspberrypi,esp32&theme=dark&perline=3" alt="Arduino, Raspberry Pi and ESP32" /></p>
+<p><img src="https://skillicons.dev/icons?i=arduino,raspberrypi,ros&theme=dark&perline=3" alt="Arduino, Raspberry Pi and ROS" /></p>
 
 <details>
   <summary><strong>Extended technologies & engineering concepts</strong></summary>
